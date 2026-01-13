@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+        <title> Recetas veganas fáciles </title>
+        <link>https://www.recetasveganasfaciles.com</link>
+        <description> Blog con recetas veganas rápidas saludables para todos los días.</description>
+        <language>es</language>
+        <item>
+            <title>Ensalada de garbanzos</title>
+            <guid>https://www.recetasveganasfaciles.com/ensalada-garbazon</guid>
+            <description>Una ensalada con garbanzos, tomate, pepino y un toque de limón.</description>
+        </item>
+        <item>
+        <title>Batido de platano y avena</title>
+            <guid>https://www.recetasveganasfaciles.com/batido-platano-avena</guid>
+            <description>Un batido para el desayuno, platano, avena y leche vegetal</description>
+        </item>
+        <title>Tacos de lenteja</title>
+            <guid>https://www.recetasveganasfaciles.com/tacis-lentejas</guid>
+            <description>Tacos rellenos de lentejas y verduras frescas</description>
+        </item>
+    </channel>
+</rss>
